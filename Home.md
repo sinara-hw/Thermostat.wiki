@@ -4,7 +4,7 @@ Thermostat is 2-channel temperature controller EEM based on the Thorlabs [MTD415
 - **Channel count**: 2
 - **Sensor**: 10k NTC thermistor
 - **Load (heater/TEC) drive**: up to 6W (+-1.5A with 4V compliance, 2.66 Ohm load for optimal performance)
-- **Form factor:** 3U module or stand-alone AL enclosure. 3U form factor enables 2 modules stacking and sharing Ethernet-UART converter and PoE converter
+- **Form factor:** 3U module or stand-alone AL enclosure (Hammond [1455C1202](https://www.hammfg.com/part/1455C1202)). 3U form factor enables 2 modules stacking and sharing Ethernet-UART converter and PoE converter
 - **Output connectors**: Sensor and load connect via either terminal block connector on the front panel or via internal 100mil pin-header.
 - **Programming interface**: UART (1 per channel) accessible via RJ45 connector on the front panel 
 - **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, via 100mils Zotino connector or PoE (up to 30W).
