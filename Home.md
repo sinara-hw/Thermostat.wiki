@@ -1,4 +1,4 @@
-Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver , capable of driving 6W into a TEC or resistive heater. 
+Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver , capable of driving 6W into a TEC or resistive heater. Sensor interface is based on AD7172 ADC
 
 # Overview
 - **Channel count**: 2
@@ -8,10 +8,11 @@ Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver
 - **Output connectors**: Sensor and load connect via either terminal block connector on the front panel or via internal 100mil pin-header.
 - **Programming interface**: Ethernet accessible via RJ45 connector on the front panel 
 - **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, via 100mils Zotino connector or PoE (up to 30W).
+- **TM4C ARM Cortex M4F CPU**
 
 
 # Comments
-- Idea is to keep this board as advanced version of [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki)
+- Idea is to make this board as advanced version of [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki)
 - 1 LED per channel to indicate if the temperature is in range . Also have a single power LED.
 - unique ID chip for TM4C and identification purposes.
 
