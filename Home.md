@@ -21,5 +21,6 @@ Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver
 ![2 channel 3U version](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%203U_2.PNG)
 
 ### 2 channel stand-alone version
+Enclosure is Hammond PN 1455C1202
 ![](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%20standalone_1.PNG)
 ![](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%20standalone_2.PNG)
