@@ -16,6 +16,7 @@ Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver
 - 1 LED per channel to indicate if the temperature is in range . Also have a single power LED.
 - unique ID chip for TM4C and identification purposes.
 
+![Thermostat](Thermostat_v1.0_top_small.jpg)
 
 ### 2 channel 3U version
 ![2 channel 3U version](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%203U_2.PNG)
