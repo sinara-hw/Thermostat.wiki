@@ -5,7 +5,7 @@ Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver
 - **Sensor**: 10k NTC thermistor
 - **Load (heater/TEC) drive**: up to 8W (+-2A with 4V compliance)
 - **Form factor:** 3U module or stand-alone AL enclosure (Hammond [1455C1202](https://www.hammfg.com/part/1455C1202)). 
-- **Output connectors**: Sensor and load connect via either terminal block connector on the front panel or via internal 100mil pin-header.
+- **Output connectors**: Sensor and load connect via either terminal block connector on the front panel or via internal 100mil pin-header (can be broken out to a separate front panel with 2xD9, such as Schroff 30849-750).
 - **Programming interface**: Ethernet accessible via RJ45 connector on the front panel 
 - **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, via 100mils Zotino connector or PoE (up to 30W).
 - **TM4C ARM Cortex M4F CPU**
