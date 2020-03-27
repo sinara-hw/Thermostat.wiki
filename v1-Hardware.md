@@ -1,4 +1,4 @@
-**This page reflects the earlier v1 prototype.  The wiki page for the current version is [here](https://github.com/sinara-hw/Thermostat/wiki/).**
+**This page reflects the earlier v1 prototype based on a different microcontroller.  The wiki page for the current version is [here](https://github.com/sinara-hw/Thermostat/wiki/).**
 
 Thermostat is 2-channel temperature controller EEM based on MAXIM MAX1968 driver , capable of driving 6W into a TEC or resistive heater. Sensor interface is based on AD7172 ADC
 
