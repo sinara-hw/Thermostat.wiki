@@ -15,18 +15,17 @@ Thermostat is 2-channel temperature controller
 # Firmware
 
 [M-Labs repository](https://git.m-labs.hk/m-labs/thermostat)
-- Idea is to make this board as advanced version of [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki)
-- 1 LED per channel to indicate if the temperature is in range . Also have a single power LED.
-- unique ID chip for TM4C and identification purposes.
+
 
 # Previous Versions
 
-[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module
+[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module  
 [Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
 
-![Thermostat](Thermostat_v1.0_top_small.jpg)
 
-### 2 channel 3U version
+
+### 2 channel 3U version (note this is photo of v1 - needs updating)
+![Thermostat](Thermostat_v1.0_top_small.jpg)
 ![2 channel 3U version](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%203U_2.PNG)
 
 ### 2 channel stand-alone version
