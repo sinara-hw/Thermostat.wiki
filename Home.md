@@ -18,7 +18,7 @@ Thermostat is 2-channel temperature controller
 - 1 LED per channel to indicate if the temperature is in range . Also have a single power LED.
 - unique ID chip for TM4C and identification purposes.
 
-# Previous Verisons
+# Previous Versions
 
 [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module
 [Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
