@@ -22,7 +22,7 @@ Thermostat is 2-channel temperature controller
 [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module  
 [Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
 
-
+# Photos
 
 ### 2 channel 3U version (note this is photo of v1 - needs updating)
 ![Thermostat](Thermostat_v1.0_top_small.jpg)
