@@ -2,7 +2,7 @@ Thermostat is 2-channel temperature controller
 
 # Overview
 - **Channel count**: 2
-- **Sensor**: 10k NTC thermistor read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
+- **Sensor**: 10k NTC thermistors read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
 - **Load (heater/TEC) drive**: up to 8W (+-2A with 4V compliance) from [MAX1968 driver](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html)
 - **Form factor:** 3U module or stand-alone AL enclosure (Hammond [1455C1202](https://www.hammfg.com/part/1455C1202)). 
 - **Output connectors**: Sensor and load connect via either terminal block connector on the stand-alone enclosure version via internal 100mil pin-header on 3U version (can be broken out to a separate front panel with 2xD9, such as [Schroff 30849-750](https://schroff.nvent.com/en/schroff/30849-750)).
@@ -24,7 +24,8 @@ Thermostat is 2-channel temperature controller
 
 # Photos
 
-### 2 channel 3U version (note this is photo of v1 - needs updating)
+### 2 channel 3U version 
+Note this is photo of v1 - needs updating
 ![Thermostat](Thermostat_v1.0_top_small.jpg)
 
 ### 2 channel stand-alone version
