@@ -9,7 +9,7 @@ Thermostat is 2-channel temperature controller
 - **Programming interface**: Ethernet via RJ45 connector on the front panel 
 - **Indicators** 4 front panel LEDs
 - **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, PoE (up to 30W), internal 100mils pin-header, or rear Molex connector (3U version only).
-- **Microprocessor*: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
+- **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
 
 
 # Firmware
