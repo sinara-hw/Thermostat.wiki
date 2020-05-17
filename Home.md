@@ -1,4 +1,4 @@
-Thermostat is 2-channel temperature controller
+Thermostat is a 2-channel temperature controller.
 
 # Overview
 - **Channel count**: 2
@@ -8,7 +8,7 @@ Thermostat is 2-channel temperature controller
 - **Output connectors**: Sensor and load connect via terminal block connector on the stand-alone enclosure version or via internal 100mil pin-header on the 3U version (can be broken out to a separate front panel with 2xD9, such as [Schroff 30849-750](https://schroff.nvent.com/en/schroff/30849-750)).
 - **Programming interface**: Ethernet via RJ45 connector on the front panel 
 - **Indicators** 4 front panel LEDs
-- **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, PoE (up to 30W), internal 100mils pin-header, or rear Molex connector (3U version only).
+- **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, internal 100mils pin-header, or rear Molex connector (3U version only).  PoE (up to 30W).
 - **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
 
 
@@ -19,7 +19,7 @@ Thermostat is 2-channel temperature controller
 
 # Previous Versions
 
-[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so this board was designed as a higher-performing alternative (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
+[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so the board in this repository was designed as a higher-performing alternative (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
 [Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
 
 # Photos
