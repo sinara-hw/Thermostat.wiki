@@ -4,9 +4,9 @@ Thermostat is a 2-channel temperature controller.
 - **Channel count**: 2
 - **Sensor**: 10k NTC thermistors read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
 - **Load (heater/TEC) drive**: up to 8W (+/-2A with 4V compliance) from [MAX1968 drivers](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html)
-- **Form factor:** 3U module or stand-alone enclosure (Hammond [1455C1202](https://www.hammfg.com/part/1455C1202)). 
+- **Form factor:** 3U module or stand-alone enclosure (Hammond [1455C1202](https://www.hammfg.com/part/1455C1202)) 
 - **Output connectors**: Sensor and load connect via terminal block connector on the stand-alone enclosure version or via internal 100mil pin-header on the 3U version (can be broken out to a separate front panel with 2xD9, such as [Schroff 30849-750](https://schroff.nvent.com/en/schroff/30849-750)).
-- **Programming interface**: Ethernet via RJ45 connector on the front panel 
+- **Programming interface**: Ethernet via RJ45 connector on the front panel. USB via micro USB connector on the front panel.
 - **Indicators** 4 front panel LEDs
 - **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, internal 100mils pin-header, or rear Molex connector (3U version only).  PoE (up to 30W).
 - **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
