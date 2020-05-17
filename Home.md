@@ -25,8 +25,8 @@ Thermostat is 2-channel temperature controller
 # Photos
 
 ### 2 channel 3U version 
-Note this is photo of v1 - needs updating
 ![Thermostat](Thermostat_v2.0_top_small.jpg)
+![Thermostat](Thermostat_v2.0_bottom_small.jpg)
 
 ### 2 channel stand-alone version
 Enclosure is Hammond PN 1455C1202
