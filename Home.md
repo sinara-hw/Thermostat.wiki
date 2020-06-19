@@ -1,8 +1,11 @@
-Thermostat is a 2-channel temperature controller.
+# Thermostat
+
+2-channel temperature controller.
 
 Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Releases](https://github.com/sinara-hw/Thermostat/releases).
 
-# Overview
+## Overview
+
 - **Channel count**: 2
 - **Sensor**: 10k NTC thermistors read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
 - **Load (heater/TEC) drive**: up to 8W (+/-2A with 4V compliance) from [MAX1968 drivers](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html)
