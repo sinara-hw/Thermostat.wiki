@@ -13,7 +13,7 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
 - **Output connectors**: Sensor and load connect via terminal block connector on the stand-alone enclosure version or via internal 100mil pin-header on the 3U version (can be broken out to a separate front panel with 2xD9, such as [Schroff 30849-750](https://schroff.nvent.com/en/schroff/30849-750)).
 - **Programming interface**: Ethernet via RJ45 connector on the front panel. USB via micro USB connector on the front panel.
 - **Indicators** 4 front panel LEDs
-- **Power supply**: +12V DC (1.5A max) supplied either by a front-panel barrel connector, internal 100mils pin-header, or rear Molex connector (3U version only).  PoE (up to 30W).
+- **Power supply**: +12V DC (1.7A max) supplied either by a front-panel barrel connector, internal 100mils pin-header, or rear Molex connector (3U version only).  PoE via onboard [30W Silvertel AG5300 module](https://silvertel.com/ag5300/).
 - **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
 
 
