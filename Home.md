@@ -24,7 +24,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
 
 # Previous Versions
 
-[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so the board in this repository was designed as a higher-performing alternative (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
+[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so that approach was scrapped in favor of this one (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
+
 [Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
 
 # Photos
