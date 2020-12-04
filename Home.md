@@ -36,9 +36,9 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
 - Hardware release is [v2.0rc5](https://github.com/sinara-hw/Thermostat/releases/tag/v2.0rc5).
 - This is the version that is shipping as of 12/4/2020. 
 - Be aware of the following bugs.
-    - Do not use with with power over ethernet (POE) as this can kill be board. https://github.com/sinara-hw/Thermostat/issues/83
-    - Temperature sense pins for TEC0+/TEC0- are SENS1. Temperature sense pins for TEC1+/TEC1- are SENS0. This is not yet automatically fixed in firmware as of 12/4/2020. https://github.com/sinara-hw/Thermostat/issues/79
-
+    - Do not use with with power over ethernet (POE) as this can kill be board. [Issue 83](https://github.com/sinara-hw/Thermostat/issues/83)
+    - Temperature sense pins for TEC0+/TEC0- are SENS1. Temperature sense pins for TEC1+/TEC1- are SENS0. This is not yet automatically fixed in firmware as of 12/4/2020. [Issue 79](https://github.com/sinara-hw/Thermostat/issues/79)
+    - Fan may be needed to prevent overheating. [Issue 73](https://github.com/sinara-hw/Thermostat/issues/73#issuecomment-719938870)
 
 # Photos
 
