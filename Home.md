@@ -22,11 +22,23 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
 [M-Labs repository](https://git.m-labs.hk/m-labs/thermostat)
 
 
-# Previous Versions
+# Versions
+## Thermostat Thorlabs (v0)
+- This version lives in the following repository: [Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki).
+- Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so that approach was scrapped. See discussion (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
 
-[Thermostat_Thorlabs](https://github.com/sinara-hw/thermostat_thorlabs/wiki): Based on a Thorlabs temperature control module.  The Thorlabs module has a poor tempco and can't drive resistive heaters so that approach was scrapped in favor of this one (see [issue #4](https://github.com/sinara-hw/Thermostat/issues/4)).  
+## Thermostat v1
+- Hardware release is [v1.0rc1](https://github.com/sinara-hw/Thermostat/releases/tag/v1.0rc1). 
+- First prototype version. 
+- Wiki [link](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware)
 
-[Thermostat v1](https://github.com/sinara-hw/Thermostat/wiki/v1-Hardware): Prototype version based on a different microprocessor
+## Thermostat v2
+- Hardware release is [v2.0rc5](https://github.com/sinara-hw/Thermostat/releases/tag/v2.0rc5).
+- This is the version that is shipping as of 12/4/2020. 
+- Be aware of the following bugs.
+    - Do not use with with power over ethernet (POE) as this can kill be board. https://github.com/sinara-hw/Thermostat/issues/83
+    - Temperature sense pins for TEC0+/TEC0- are SENS1. Temperature sense pins for TEC1+/TEC1- are SENS0. This is not yet automatically fixed in firmware as of 12/4/2020. https://github.com/sinara-hw/Thermostat/issues/79
+
 
 # Photos
 
