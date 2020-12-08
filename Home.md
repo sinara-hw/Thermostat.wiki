@@ -41,6 +41,9 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
     - Fan may be needed to prevent overheating. [Issue 73](https://github.com/sinara-hw/Thermostat/issues/73#issuecomment-719938870)
 - As of [12/8/2020](https://git.m-labs.hk/M-Labs/thermostat/issues/23#issuecomment-1221) Thermostat is not ready for production use. 
 
+## Thermostat EEM
+- Hardware in development for [Thermostat on EEM](https://github.com/sinara-hw/Thermostat_EEM) form factor. 
+
 # Photos
 
 ### 2 channel 3U version 
