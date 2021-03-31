@@ -41,7 +41,7 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
     - [Current pulse on startup](https://git.m-labs.hk/M-Labs/thermostat/issues/56)
 
 ## Thermostat EEM
-- Hardware in development for [Thermostat on EEM](https://github.com/sinara-hw/Thermostat_EEM) form factor. 
+- Hardware in development for [Thermostat on EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) form factor. 
 
 # Photos
 
