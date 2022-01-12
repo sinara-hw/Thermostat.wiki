@@ -21,6 +21,7 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat/Release
 
 [M-Labs repository](https://git.m-labs.hk/m-labs/thermostat)
 
+A fresh firmware for Thermostat using MQTT/Miniconf is available at [QUARTIQ Thermostat-MQTT](https://github.com/quartiq/thermostat-mqtt/). This supports for example control and telemetry through the same mechanisms as e.g. Stabilizer and Booster-NGFW. This is part of the [AI-ARTIQ](https://ai-artiq.quartiq.de/) testbed to the firmware for [Thermostat-EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki).
 
 # Versions
 ## Thermostat Thorlabs (v0)
